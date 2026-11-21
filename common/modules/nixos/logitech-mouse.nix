@@ -3,7 +3,7 @@
     enable = true;
     userService = {
       enable = true;
-      window = "only";
+      window = "hide";
     };
   };
 }

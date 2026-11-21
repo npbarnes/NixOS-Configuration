@@ -185,6 +185,7 @@
                 "org.kde.kscreen"
                 "org.kde.plasma.printmanager"
                 "org.kde.contacts"
+                "indicator-solaar"
               ];
               others = [
                 "org.kde.kdeconnect"
