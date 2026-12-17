@@ -8,7 +8,7 @@
 
     Service = {
       Type = "oneshot";
-      ExecStartPre = "${pkgs.coreutils}/bin/sleep 5";
+      ExecStartPre = "${pkgs.coreutils}/bin/sleep 10";
       ExecStart = "${pkgs.systemd}/bin/systemctl --user restart wireplumber.service";
     };
 
